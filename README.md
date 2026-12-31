@@ -77,6 +77,9 @@ El proyecto incluye seis visualizaciones principales:
 
 ### Evolución de casos en Centroamérica
 ![Línea de tiempo](Linea%20de%20tiempo.png)
+
+### Grafica de barras 
+![Grafico de barras](grafico%20de%20barras.png)
 ## Limitaciones
 
 - El conjunto de datos utiliza un promedio móvil de siete días, por lo que los casos acumulados calculados representan estimaciones y no cifras oficiales exactas.
