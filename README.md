@@ -75,6 +75,8 @@ El proyecto incluye seis visualizaciones principales:
 - Nicaragua presenta la menor cantidad de casos reportados estimados.
 - El año 2022 presenta la mayor cantidad estimada de casos en El Salvador dentro del período anual analizado.
 
+### Evolución de casos en Centroamérica
+![Evolución de casos](Linea de tiempo.png)
 ## Limitaciones
 
 - El conjunto de datos utiliza un promedio móvil de siete días, por lo que los casos acumulados calculados representan estimaciones y no cifras oficiales exactas.
