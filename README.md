@@ -76,7 +76,7 @@ El proyecto incluye seis visualizaciones principales:
 - El año 2022 presenta la mayor cantidad estimada de casos en El Salvador dentro del período anual analizado.
 
 ### Evolución de casos en Centroamérica
-![Linea de tiempo](Linea de tiempo.png)
+![Línea de tiempo](Linea%20de%20tiempo.png)
 ## Limitaciones
 
 - El conjunto de datos utiliza un promedio móvil de siete días, por lo que los casos acumulados calculados representan estimaciones y no cifras oficiales exactas.
